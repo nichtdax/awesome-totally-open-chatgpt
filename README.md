@@ -253,5 +253,9 @@ MOSS: An open-source tool-augmented conversational language model from Fudan Uni
 Related links:
 - [English readme](https://github.com/OpenLMLab/MOSS/blob/main/README_en.md)
 
+## [AI Cloud Status Monitor MCP](https://www.mcpstamp.com/free-servers/ai-cloud-status-monitor-mcp/)
+
+Public MCP server for checking live status, component health, and active incidents across AI and cloud platforms without an API key.
+
 Tags: Full
 
