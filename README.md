@@ -73,6 +73,7 @@ Related links:
 - [spaces/togethercomputer/OpenChatKit](https://huggingface.co/spaces/togethercomputer/OpenChatKit)
 
 Tags: Full
+- [SERP AI](https://neocortexai.in/serp-ai) - Chrome extension to analyze Google Search Results (SERPs) with AI, track keyword rankings, and uncover competitor content gaps.
 
 ## [oobabooga/text-generation-webui](https://github.com/oobabooga/text-generation-webui)
 
